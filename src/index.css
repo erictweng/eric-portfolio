@@ -28,6 +28,15 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* Light Lab sunlight layer sits behind the page. While it's mounted (html.ll-sunlight),
+   page-coloured section backgrounds go transparent so it shows through; the body
+   keeps the same colour underneath, so nothing else changes. */
+html.ll-sunlight #root > div[style*="background-color: var(--color-bg)"],
+html.ll-sunlight section[style*="background-color: var(--color-bg)"],
+html.ll-sunlight footer[style*="background-color: var(--color-bg)"] {
+  background-color: transparent !important;
+}
+
 /* Prevent flash of wrong theme */
 .theme-transition {
   transition: background-color 0.3s ease, color 0.3s ease;
