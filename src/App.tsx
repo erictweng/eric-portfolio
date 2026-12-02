@@ -3,6 +3,7 @@ import Footer from './components/Footer';
 import Hero from './sections/Hero';
 import Services from './sections/Services';
 import Projects from './sections/Projects';
+import Spaces from './sections/Spaces';
 import TechStack from './sections/TechStack';
 import Experience from './sections/Experience';
 import About from './sections/About';
@@ -17,6 +18,7 @@ function AppContent() {
         <About />
         <Services />
         <Projects />
+        <Spaces />
         <TechStack />
         <Experience />
         <Contact />
